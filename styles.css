@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --green: #06d6a0;
+  --red: #ef476f;
+  --yellow: #ffd166;
+  --dark: #333;
+  --light: #fff;
+  --blue: #118ab2;
+  --font: "Montserrat", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-color: var(--yellow);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: var(--font);
+}
+
+h1 {
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+input,
+button {
+  padding: 0.4rem;
+  border: none;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+input:focus,
+#clear-btn:focus,
+#check-btn:focus {
+  outline: none;
+  padding: 0.5rem;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+input {
+  color: #333;
+}
+
+#clear-btn {
+  background-color: var(--red);
+  color: var(--light);
+}
+
+#check-btn {
+  background-color: var(--blue);
+  color: var(--light);
+}
+
+#results-div {
+  text-align: center;
+  margin-top: 1rem;
+  color: var(--light);
+  line-height: 2rem;
+  border-radius: 4px;
+}
+
+.valid {
+  background-color: var(--green);
+}
+
+.invalid {
+  background-color: var(--red);
+}
